@@ -9,6 +9,7 @@ import (
 func main() {
 	http.HandleFunc("/home", handlers.Home)
 	http.HandleFunc("/artists",handlers.Artists)
+	http.HandleFunc("/dates",handlers.Dates)
 	fmt.Println("serverer launched on : http://localhost:8080/home")
 	http.ListenAndServe(":8080",nil)
 }
