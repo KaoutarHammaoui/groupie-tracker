@@ -1,0 +1,84 @@
+body {
+    background-color: #CDCDCD;
+}
+
+.nameImg {
+
+    width: fit-content;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.NAME {
+    max-width: 380px;
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    color: #1A739C;
+    letter-spacing: 5px;
+}
+
+
+    .dates {
+        display: inline;
+    }
+
+    .loc {
+        margin-left: 5%;
+        font-family: monospace;
+    }
+
+    .date {
+        margin-left: 15%;
+        color: rgba(0, 0, 0, 0.685);
+        transform: translateY(-14%);
+    }
+
+    .fstBlock,
+    .locsDates {
+        font-size: 20px;
+        background: linear-gradient(#FF6A26, #00AFFF);
+        min-width: 380px;
+        border-radius: 15%;
+
+
+    }
+
+    .title {
+        font-style: italic;
+        margin-left: 8%;
+        color: #464646;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    .blocks {
+        display: flex;
+        justify-content: center;
+        gap: 25%;
+        padding: 20px;
+    }
+
+    .members {
+        font-family: monospace;
+    }
+    .btn{
+        max-width: fit-content;
+        margin: 0 auto;
+        display: flex;
+        gap: 15px;
+        padding: 20px;
+        background-color: #1A739C;
+        border-radius: 25%;
+    }
+    a{
+        text-decoration: none;
+        -webkit-background-clip: text;
+        background-clip: text;
+        font-weight: bolder;
+                color:  #FF6A26;
+                font-family: monospace;
+
+
+    }
