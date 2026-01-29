@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="/design/home.css">
+    <title>Groupie Tracker</title>
 </head>
 <body>
-             <h1>hey dear, u can choice here what data u wanna see</h1>
-
-    <form  method="POST">
-    <select name="options" id="">
-        <option value="artists"  >artists</option>
-        <option value="locations">locations</option>
-        <option value="dates">dates</option>
-        <option value="relations">relations</option>
-    </select>
-    <button type="submit">choose</button>
-    </form>
+    <div class="bands">
+         {{range .}}
+    <div >
+        <a href="/artist/{{.ID}}">
+            <img src="{{.Image}}" alt="{{.Name}}">
+        </a>
+        <p class="name">{{.Name}}</p>
+    </div>
+    {{end}}
+    </div>
    
 </body>
 </html>

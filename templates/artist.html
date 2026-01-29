@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/design/artist.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="nameImg">
+        <img src="{{.Artist.Image}}" alt="">
+        <p> <b class="NAME"> {{.Artist.Name}} </b></p>
+
+    </div>
+<div class="blocks">
+    <div class="fstBlock">
+        <p>
+           <span class="title">Creation Date :</span>  {{.Artist.CreationDate}}
+        </p>
+        <div>
+            <p>
+               <span class="title">First Album:</span>  {{.Artist.FirstAlbum}}
+            </p>
+        </div>
+ <div>
+            <br>
+            <ul>
+                <p class="title">Members: </p>
+                <p>
+                    {{range .Artist.Members}}
+                    <li class="members">{{.}}</li>
+                    {{end}}
+                </p>
+            </ul>
+
+        </div>
+
+
+    </div>
+    <div class="locsDates">
+        <p class="title">Locations & dates:</p>
+        {{range $location, $dates:=.Relations}}
+        <p class="loc"> 📍{{$location}}:
+        <div class="date">
+            {{range $dates}} {{.}} <br> {{end}}
+
+        </div>
+        </p>
+
+        {{end}}
+    </div>
+</div>
+<div class="btn">
+    <a href="/artists">back to home ⬅️</a>
+</div>
+</body>
+
+</html>

@@ -3,13 +3,18 @@ package handlers
 import (
 	"html/template"
 	"net/http"
+
+	"piscine/logic"
 )
 
-func Locations(w http.ResponseWriter, r *http.Request) {
-tmpl,err:=template.ParseFiles("templates/locations.html")
-if err!=nil{
-	http.Error(w,"cn't redirect to it",http.StatusSeeOther)
-	return
-}
-tmpl.Execute(w,nil)
+func Locs(w http.ResponseWriter, r *http.Request) {
+	loc, err := logic.Locations()
+	if err != nil {
+		return
+	}
+	tmpl, err := template.ParseFiles("templates/artist.html")
+	if err != nil {
+		return
+	}
+	tmpl.Execute(w, loc)
 }
